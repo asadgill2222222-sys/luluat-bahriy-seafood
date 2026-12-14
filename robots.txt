@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luluat-bahriy-seafood.vercel.app/sitemap.xml
